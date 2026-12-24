@@ -1,0 +1,64 @@
+name: 报 Bug
+description: 按 README 跑不通、报错，或结果与预期不一致
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请把「环境 + 复现步骤 + 报错原文」填全，能大幅缩短定位时间。
+        ⚠️ 提交前请删除日志里的 API Key、AppID、AppSecret、Cookie 等敏感信息。
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 卡在哪一步
+      options:
+        - 环境安装 / 依赖
+        - 环境检查（check_env）
+        - 生成播客对话脚本
+        - TTS 合成音频
+        - 上传素材库
+        - 插入草稿第一行
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 运行环境
+      placeholder: 例：Windows 11 / Node 18 / Python 3.10 / Chrome 131
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      description: 从哪一步开始、执行了什么命令或说了什么话
+      placeholder: |
+        1. 执行 ...
+        2. 输入 ...
+        3. 看到 ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际结果与报错原文（已脱敏）
+      description: 贴完整报错，不要只贴最后一行
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前自查
+      options:
+        - label: 已按 README 步骤操作，且跑过环境检查
+          required: true
+        - label: 已删除日志和截图中的密钥、AppID、Cookie 等敏感信息
+          required: true

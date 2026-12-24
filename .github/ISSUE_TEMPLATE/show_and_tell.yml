@@ -1,0 +1,33 @@
+name: 晒作品
+description: 用技能包做出了东西，来晒一下
+title: "[Show] "
+labels: ["showcase"]
+body:
+  - type: textarea
+    id: work
+    attributes:
+      label: 作品说明
+      description: 做的是什么、发在哪、效果如何（贴截图或链接）
+    validations:
+      required: true
+  - type: input
+    id: format
+    attributes:
+      label: 平台 / 画幅 / 时长
+      placeholder: 例：公众号 / MP3 / 2 分 30 秒
+  - type: textarea
+    id: review
+    attributes:
+      label: 哪一步最顺，哪一步翻车
+      description: 踩坑最有价值，欢迎写清楚，我们会据此改文档
+    validations:
+      required: true
+  - type: dropdown
+    id: consent
+    attributes:
+      label: 是否同意公开展示
+      options:
+        - 同意在本仓库 README 或讨论区引用
+        - 仅讨论，不公开引用
+    validations:
+      required: true

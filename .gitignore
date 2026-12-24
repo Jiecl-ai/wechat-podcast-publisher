@@ -1,0 +1,24 @@
+# 依赖与构建产物
+node_modules/
+__pycache__/
+*.pyc
+
+# 密钥与本地配置
+.env
+.env.*
+!.env.example
+secrets*.json
+*.pem
+*.key
+
+# 运行产物（本地产物不入库）
+wechat_session/
+samples/
+renders/
+snapshots/
+output/
+build/
+*.log
+
+# HyperFrames 本地状态（含本机绝对路径，不入库）
+.hyperframes/

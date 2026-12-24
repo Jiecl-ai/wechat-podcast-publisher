@@ -1,0 +1,42 @@
+name: 提需求
+description: 想要新平台、新能力、新示例，或者觉得某一步太难用
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 想解决什么场景
+      description: 谁在什么情况下要产出什么东西
+      placeholder: 例：学校公众号小编，每篇推文都要配一段 2 分钟的音频版
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: 现在怎么做、痛在哪
+      placeholder: 现在用 XX 工具，要手动做 1/2/3，最费时间的是 ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望的能力
+      placeholder: 希望能一条命令 / 一句话完成 ...；输入是 ...，输出是 ...
+    validations:
+      required: true
+  - type: dropdown
+    id: willing
+    attributes:
+      label: 你愿意参与吗
+      options:
+        - 愿意提 PR
+        - 可以帮忙测试
+        - 只能提建议
+    validations:
+      required: true
+  - type: textarea
+    id: refs
+    attributes:
+      label: 参考材料（可选）
+      description: 参考链接、截图、同类工具，都可以
